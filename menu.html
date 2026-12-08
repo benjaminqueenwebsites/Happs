@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Happ's Luncheonette · Walk-Up Luncheonette &amp; Takeout Lunch Counter</title>
+  <meta
+    name="description"
+    content="Counter menu for Happ's Luncheonette at 1862 Frankford Ave in Fishtown, Philadelphia: Breakfast, Lunch, Burgers, Steaks, and Hoagies."
+  />
+  <meta property="og:title" content="Menu | Happ's Luncheonette" />
+  <meta
+    property="og:description"
+    content="All-day breakfast sandwiches, lunch sandwiches, burgers, steaks, and hoagies at 1862 Frankford Ave, Fishtown."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,600&family=Work+Sans:wght@400;500;600;700&family=Yellowtail&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to menu</a>
+
+  <div class="top-marquee">
+    <div class="container top-marquee-inner">
+      <span class="marquee-identity">WALK-UP LUNCHEONETTE · TAKEOUT LUNCH COUNTER</span>
+      <span class="marquee-status">
+        <span class="status-dot" data-status-dot aria-hidden="true"></span>
+        <span data-live-status>Tue–Sun: 8 AM – 3 PM · Closed Monday</span>
+      </span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo-link" href="index.html" aria-label="Happ's Luncheonette Home">
+        <img
+          class="site-logo"
+          src="assets/images/happs-logo.png"
+          alt="Happ's Luncheonette Since 1962 logo"
+          onerror="this.onerror=null;this.src='assets/images/happs-logo.svg';"
+        />
+        <span class="brand-meta-text">
+          <span class="brand-meta-title">Happ's Luncheonette</span>
+          <span class="brand-meta-sub">1862 Frankford Ave · Fishtown</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        data-menu-toggle
+        aria-expanded="false"
+        aria-controls="primary-nav-drawer"
+      >
+        Menu ☰
+      </button>
+
+      <div class="nav-wrap" id="primary-nav-drawer" data-nav-drawer>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="menu.html" aria-current="page">Menu</a>
+          <a class="nav-link" href="visit.html">Visit</a>
+        </nav>
+        <a
+          class="btn btn-gold btn-sm"
+          data-grubhub-link
+          href="https://www.grubhub.com/restaurant/happs-luncheonette-1862-frankford-ave-philadelphia/5715736?affiliate=1082&utm_source=yelp&utm_medium=affiliate&utm_campaign=1082&utm_content=5715736&orderMethod=pickup&utm_source_id=3c5610c4-2e50-4ccc-87d6-481b4ff4b5f6"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Order Online ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <div class="sign-badge">Walk-Up Luncheonette · Takeout Lunch Counter</div>
+          <h1 class="page-title">Counter Menu</h1>
+          <p class="page-lead">
+            Walk up to order at 1862 Frankford Ave, call <a class="inline-gold-link" href="tel:+12157396542">(215) 739-6542</a>, or order ahead for pickup through Grubhub.
+          </p>
+        </div>
+        <a
+          class="btn btn-gold"
+          data-grubhub-link
+          href="https://www.grubhub.com/restaurant/happs-luncheonette-1862-frankford-ave-philadelphia/5715736?affiliate=1082&utm_source=yelp&utm_medium=affiliate&utm_campaign=1082&utm_content=5715736&orderMethod=pickup&utm_source_id=3c5610c4-2e50-4ccc-87d6-481b4ff4b5f6"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Order Online ↗
+        </a>
+      </div>
+    </section>
+
+    <div class="menu-toolbar" aria-label="Menu filters">
+      <div class="container menu-toolbar-inner">
+        <div class="filter-pills" role="group" aria-label="Menu categories">
+          <button type="button" class="pill-btn" data-filter-cat="all" aria-pressed="true">All</button>
+          <button type="button" class="pill-btn" data-filter-cat="breakfast" aria-pressed="false">Breakfast</button>
+          <button type="button" class="pill-btn" data-filter-cat="lunch" aria-pressed="false">Lunch</button>
+          <button type="button" class="pill-btn" data-filter-cat="burgers" aria-pressed="false">Burgers</button>
+          <button type="button" class="pill-btn" data-filter-cat="steaks" aria-pressed="false">Steaks</button>
+          <button type="button" class="pill-btn" data-filter-cat="hoagies" aria-pressed="false">Hoagies</button>
+        </div>
+
+        <label class="sr-only" for="menu-search-input">Search menu items</label>
+        <input
+          id="menu-search-input"
+          class="menu-search"
+          type="search"
+          placeholder="Search menu (e.g. bacon, tuna, steak)..."
+          data-menu-search
+        />
+      </div>
+    </div>
+
+    <section class="cream-section">
+      <div class="container">
+        <div class="accuracy-banner" role="note">
+          <strong>Menu Accuracy Note:</strong> Breakfast and lunch items and prices below are based on public listings and should be treated as unverified until confirmed at the counter or on Grubhub. Burger, steak, and hoagie selections are placeholders with prices available at the window.
+        </div>
+
+        <div class="menu-boards" data-menu-boards>
+          <article class="menu-board" data-cat-section="breakfast" id="breakfast">
+            <div class="board-head">
+              <div>
+                <p class="script-accent script-accent--dark">Served All Day</p>
+                <h2>Breakfast</h2>
+              </div>
+              <span class="board-sub">Served all day, on your choice of bread.</span>
+            </div>
+            <div class="menu-grid">
+              <div class="menu-row" data-search-text="egg and cheese breakfast $7">
+                <div class="menu-row-top">
+                  <span class="item-name">Egg &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$7</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="egg white and cheese breakfast $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Egg White &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="bacon egg and cheese breakfast $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Bacon, Egg &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="sausage egg and cheese breakfast $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Sausage, Egg &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="turkey bacon egg and cheese breakfast $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Turkey Bacon, Egg &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="ham egg and cheese breakfast $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Ham, Egg &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="hot sausage egg and cheese breakfast $10">
+                <div class="menu-row-top">
+                  <span class="item-name">Hot Sausage, Egg &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$10</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="steak egg and cheese breakfast $10">
+                <div class="menu-row-top">
+                  <span class="item-name">Steak, Egg &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$10</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="chicken egg and cheese breakfast $10">
+                <div class="menu-row-top">
+                  <span class="item-name">Chicken, Egg &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$10</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="egg and cheese burger breakfast $10">
+                <div class="menu-row-top">
+                  <span class="item-name">Egg &amp; Cheese Burger</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$10</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="muffin corn or blueberry breakfast $3">
+                <div class="menu-row-top">
+                  <span class="item-name">Muffin, corn or blueberry</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$3</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="extra bacon or turkey bacon breakfast $3">
+                <div class="menu-row-top">
+                  <span class="item-name">Extra Bacon or Turkey Bacon</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$3</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-board" data-cat-section="lunch" id="lunch">
+            <div class="board-head">
+              <div>
+                <p class="script-accent script-accent--dark">Lunch Counter</p>
+                <h2>Lunch</h2>
+              </div>
+              <span class="board-sub">Sandwiches on white or wheat, toasted if you like.</span>
+            </div>
+            <div class="menu-grid">
+              <div class="menu-row" data-search-text="grilled cheese lunch $5">
+                <div class="menu-row-top">
+                  <span class="item-name">Grilled Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$5</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="grilled ham and cheese lunch $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Grilled Ham &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="tblt t.b.l.t. turkey bacon lettuce tomato lunch $9">
+                <div class="menu-row-top">
+                  <span class="item-name">T.B.L.T.</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+                <p class="item-note">Turkey bacon, lettuce and tomato.</p>
+              </div>
+              <div class="menu-row" data-search-text="hot sausage and cheese lunch $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Hot Sausage &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="ham and cheese lettuce tomato onion lunch $8">
+                <div class="menu-row-top">
+                  <span class="item-name">Ham &amp; Cheese</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$8</span>
+                </div>
+                <p class="item-note">Lettuce, tomato and onion.</p>
+              </div>
+              <div class="menu-row" data-search-text="ham and cheese club bacon turkey bacon lunch $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Ham &amp; Cheese Club</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+                <p class="item-note">With bacon or turkey bacon.</p>
+              </div>
+              <div class="menu-row" data-search-text="tuna cheese lettuce tomato lunch $8">
+                <div class="menu-row-top">
+                  <span class="item-name">Tuna</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$8</span>
+                </div>
+                <p class="item-note">Cheese, lettuce and tomato.</p>
+              </div>
+              <div class="menu-row" data-search-text="tuna cheese club bacon turkey bacon lunch $9">
+                <div class="menu-row-top">
+                  <span class="item-name">Tuna Cheese Club</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price">$9</span>
+                </div>
+                <p class="item-note">With bacon or turkey bacon.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-board" data-cat-section="burgers" id="burgers">
+            <div class="board-head">
+              <div>
+                <p class="script-accent script-accent--dark">Counter Board</p>
+                <h2>Burgers</h2>
+              </div>
+              <span class="board-sub">Placeholder selections · Ask at the counter or check Grubhub for pricing</span>
+            </div>
+            <div class="menu-grid">
+              <div class="menu-row" data-search-text="hamburger burgers">
+                <div class="menu-row-top">
+                  <span class="item-name">Hamburger</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="cheeseburger burgers">
+                <div class="menu-row-top">
+                  <span class="item-name">Cheeseburger</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="bacon cheeseburger burgers">
+                <div class="menu-row-top">
+                  <span class="item-name">Bacon Cheeseburger</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-board" data-cat-section="steaks" id="steaks">
+            <div class="board-head">
+              <div>
+                <p class="script-accent script-accent--dark">Counter Board</p>
+                <h2>Steaks</h2>
+              </div>
+              <span class="board-sub">Placeholder selections · Ask at the counter or check Grubhub for pricing</span>
+            </div>
+            <div class="menu-grid">
+              <div class="menu-row" data-search-text="cheese steak cheesesteak steaks">
+                <div class="menu-row-top">
+                  <span class="item-name">Cheese Steak</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="egg cheese steak cheesesteak steaks">
+                <div class="menu-row-top">
+                  <span class="item-name">Egg Cheese Steak</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="chicken cheese steak cheesesteak steaks">
+                <div class="menu-row-top">
+                  <span class="item-name">Chicken Cheese Steak</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-board" data-cat-section="hoagies" id="hoagies">
+            <div class="board-head">
+              <div>
+                <p class="script-accent script-accent--dark">Counter Board</p>
+                <h2>Hoagies</h2>
+              </div>
+              <span class="board-sub">Placeholder selections · Ask at the counter or check Grubhub for pricing</span>
+            </div>
+            <div class="menu-grid">
+              <div class="menu-row" data-search-text="ham and cheese hoagie hoagies">
+                <div class="menu-row-top">
+                  <span class="item-name">Ham &amp; Cheese Hoagie</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="turkey hoagie hoagies">
+                <div class="menu-row-top">
+                  <span class="item-name">Turkey Hoagie</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+              <div class="menu-row" data-search-text="tuna hoagie hoagies">
+                <div class="menu-row-top">
+                  <span class="item-name">Tuna Hoagie</span>
+                  <span class="item-leader" aria-hidden="true"></span>
+                  <span class="item-price item-price--tbd">Ask at counter</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-empty" data-menu-empty hidden>
+          <p>No menu items matched your search.</p>
+          <button type="button" class="btn btn-green btn-sm" data-reset-menu>Show All Menu Items</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <div class="container cta-strip-inner">
+        <div>
+          <p class="script-accent">Takeout &amp; Pickup</p>
+          <h2>Order Ahead or Walk Right Up.</h2>
+          <p>Online orders are handled through Grubhub, or walk up to 1862 Frankford Ave.</p>
+        </div>
+        <div class="cta-row">
+          <a
+            class="btn btn-gold"
+            data-grubhub-link
+            href="https://www.grubhub.com/restaurant/happs-luncheonette-1862-frankford-ave-philadelphia/5715736?affiliate=1082&utm_source=yelp&utm_medium=affiliate&utm_campaign=1082&utm_content=5715736&orderMethod=pickup&utm_source_id=3c5610c4-2e50-4ccc-87d6-481b4ff4b5f6"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Order Online ↗
+          </a>
+          <a class="btn btn-cream" href="tel:+12157396542">Call (215) 739-6542</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="footer-logo-link" href="index.html">
+            <img
+              class="footer-logo"
+              src="assets/images/happs-logo.png"
+              alt="Happ's Luncheonette Since 1962 logo"
+              onerror="this.onerror=null;this.src='assets/images/happs-logo.svg';"
+            />
+          </a>
+          <p class="footer-tagline">Walk-Up Luncheonette · Takeout Lunch Counter</p>
+          <p class="footer-desc">Serving Fishtown, Philadelphia from 1862 Frankford Ave.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Counter Menu</a></li>
+            <li><a href="visit.html">Visit, Hours &amp; Map</a></li>
+            <li><a href="index.html#about">Family History</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Location &amp; Hours</h3>
+          <ul class="footer-links">
+            <li>1862 Frankford Ave</li>
+            <li>Philadelphia, PA 19125</li>
+            <li><a href="tel:+12157396542">(215) 739-6542</a></li>
+            <li>Tue–Sun: 8 AM – 3 PM</li>
+            <li>Monday: Closed</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Order &amp; Directions</h3>
+          <div class="footer-actions">
+            <a
+              class="btn btn-gold btn-sm"
+              data-grubhub-link
+              href="https://www.grubhub.com/restaurant/happs-luncheonette-1862-frankford-ave-philadelphia/5715736?affiliate=1082&utm_source=yelp&utm_medium=affiliate&utm_campaign=1082&utm_content=5715736&orderMethod=pickup&utm_source_id=3c5610c4-2e50-4ccc-87d6-481b4ff4b5f6"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Order Online ↗
+            </a>
+            <a
+              class="btn btn-cream btn-sm"
+              href="https://www.google.com/maps/search/?api=1&query=1862+Frankford+Ave+Philadelphia+PA+19125"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Maps ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Happ's Luncheonette · Fishtown, Philadelphia</span>
+        <span>Walk-Up Takeout Counter · Online Pickup via Grubhub</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-action-bar" aria-label="Quick actions">
+    <a href="tel:+12157396542">Call (215) 739-6542</a>
+    <a
+      data-grubhub-link
+      href="https://www.grubhub.com/restaurant/happs-luncheonette-1862-frankford-ave-philadelphia/5715736?affiliate=1082&utm_source=yelp&utm_medium=affiliate&utm_campaign=1082&utm_content=5715736&orderMethod=pickup&utm_source_id=3c5610c4-2e50-4ccc-87d6-481b4ff4b5f6"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Order Online ↗
+    </a>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
