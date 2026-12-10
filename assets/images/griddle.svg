@@ -7,5 +7,5 @@
   <line x1="292" y1="286" x2="508" y2="286" stroke="#0E4131" stroke-width="12"/>
   <line x1="305" y1="266" x2="495" y2="266" stroke="#52497A" stroke-width="8"/>
   <text x="400" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#0E4131">HAM &amp; CHEESE CLUB</text>
-  <text x="400" y="514" text-anchor="middle" font-family="Courier New, monospace" font-size="16" fill="#52497A">Add assets/images/griddle.jpg to display your photo</text>
+  <text x="400" y="514" text-anchor="middle" font-family="Courier New, monospace" font-size="16" fill="#52497A">Upload griddle.jpg in CMS</text>
 </svg>

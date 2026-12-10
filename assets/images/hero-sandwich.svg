@@ -7,5 +7,5 @@
   <rect x="268" y="270" width="264" height="24" rx="6" fill="#52497A" stroke="#17201C" stroke-width="3"/>
   <rect x="275" y="298" width="250" height="32" rx="8" fill="#0E4131" stroke="#17201C" stroke-width="3"/>
   <text x="400" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#0E4131">BACON, EGG &amp; CHEESE</text>
-  <text x="400" y="514" text-anchor="middle" font-family="Courier New, monospace" font-size="16" fill="#52497A">Add assets/images/hero-sandwich.jpg to display your photo</text>
+  <text x="400" y="514" text-anchor="middle" font-family="Courier New, monospace" font-size="16" fill="#52497A">Upload hero-sandwich.jpg in CMS</text>
 </svg>

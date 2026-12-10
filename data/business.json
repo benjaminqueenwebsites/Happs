@@ -1,6 +1,8 @@
 {
   "name": "Happ's Luncheonette",
   "logo": "assets/images/happs-logo.png",
+  "footerTagline": "Philadelphia Luncheonette · Made for On the Go",
+  "footerDesc": "Serving Philadelphia from 1862 Frankford Ave.",
   "phone": "(215) 739-6542",
   "email": "",
   "streetAddress": "1862 Frankford Ave",

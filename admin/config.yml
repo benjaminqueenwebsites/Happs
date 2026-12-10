@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: YOUR-USERNAME/YOUR-REPO
+  repo: benjaminqueenwebsites/happs
   branch: main
 
 publish_mode: editorial_workflow
@@ -18,6 +18,8 @@ collections:
         fields:
           - { label: "Business Name", name: "name", widget: "string" }
           - { label: "Logo", name: "logo", widget: "image" }
+          - { label: "Footer Tagline", name: "footerTagline", widget: "string" }
+          - { label: "Footer Description", name: "footerDesc", widget: "string" }
           - { label: "Phone Number", name: "phone", widget: "string" }
           - { label: "Email Address", name: "email", widget: "string", required: false }
           - { label: "Street Address", name: "streetAddress", widget: "string" }
@@ -55,6 +57,7 @@ collections:
           - { label: "Directions URL", name: "directionsUrl", widget: "string" }
           - { label: "Ordering Link (Grubhub)", name: "orderUrl", widget: "string" }
           - { label: "Reservation / Catering URL", name: "reservationUrl", widget: "string", required: false }
+          - { label: "Entrance / Accessibility Note (e.g. No steps at the door)", name: "accessibilityNote", widget: "string", required: false }
           - { label: "Contact Form or Inquiry Note", name: "contactFormInfo", widget: "text", required: false }
 
   - name: "home_about"
@@ -80,6 +83,7 @@ collections:
           - { label: "Hero Photo Caption", name: "heroPhotoCaption", widget: "string" }
           - { label: "Hero Photo Tag", name: "heroPhotoTag", widget: "string" }
           - { label: "Featured Section Title", name: "featuredTitle", widget: "string" }
+          - { label: "Favorites Price Disclaimer (clear when confirmed)", name: "featuredDisclaimer", widget: "text", required: false }
           - label: "Featured Menu Items"
             name: "featuredItems"
             widget: "list"
@@ -137,7 +141,7 @@ collections:
         label: "Menu Categories & Items"
         file: "data/menu.json"
         fields:
-          - { label: "Menu Accuracy Note", name: "accuracyNotice", widget: "text" }
+          - { label: "Menu Accuracy Note (clear when confirmed)", name: "accuracyNotice", widget: "text", required: false }
           - label: "Menu Categories"
             name: "categories"
             widget: "list"

@@ -4,6 +4,13 @@
   const DEFAULT_GRUBHUB =
     "https://www.grubhub.com/restaurant/happs-luncheonette-1862-frankford-ave-philadelphia/5715736?affiliate=1082&utm_source=yelp&utm_medium=affiliate&utm_campaign=1082&utm_content=5715736&orderMethod=pickup&utm_source_id=3c5610c4-2e50-4ccc-87d6-481b4ff4b5f6";
 
+  const SVG_FALLBACKS = {
+    "assets/images/happs-logo.png": "assets/images/happs-logo.svg",
+    "assets/images/hero-sandwich.jpg": "assets/images/hero-sandwich.svg",
+    "assets/images/cheesesteak.jpg": "assets/images/cheesesteak.svg",
+    "assets/images/griddle.jpg": "assets/images/griddle.svg"
+  };
+
   function syncStickyHeaderHeight() {
     const header = document.querySelector(".site-header");
     if (!header) return;
@@ -16,6 +23,12 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function fallbackAttr(src) {
+    const clean = String(src || "").replace(/^\//, "");
+    const svg = SVG_FALLBACKS[clean];
+    return svg ? `onerror="this.onerror=null;this.src='${svg}';"` : "";
   }
 
   function getPhillyStatus() {
@@ -184,6 +197,8 @@
 
     if (biz.name) document.querySelectorAll("[data-biz-name]").forEach((el) => { el.textContent = biz.name; });
     if (biz.logo) document.querySelectorAll("[data-brand-logo]").forEach((el) => { el.setAttribute("src", biz.logo); });
+    if (biz.footerTagline) document.querySelectorAll("[data-footer-tagline]").forEach((el) => { el.textContent = biz.footerTagline; });
+    if (biz.footerDesc) document.querySelectorAll("[data-footer-desc]").forEach((el) => { el.textContent = biz.footerDesc; });
     if (biz.streetAddress) document.querySelectorAll("[data-biz-street]").forEach((el) => { el.textContent = biz.streetAddress; });
     if (biz.cityStateZip) document.querySelectorAll("[data-biz-city]").forEach((el) => { el.textContent = biz.cityStateZip; });
     const fullAddr = contact?.address || `${biz.streetAddress}, ${biz.cityStateZip}`;
@@ -340,7 +355,7 @@
           (item) => `
         <article class="diner-card">
           <div class="diner-card-media">
-            <img src="${esc(item.image)}" alt="${esc(item.imageAlt || item.title)}" width="800" height="600" loading="lazy" />
+            <img src="${esc(item.image)}" alt="${esc(item.imageAlt || item.title)}" width="800" height="600" loading="lazy" ${fallbackAttr(item.image)} />
             ${item.badge ? `<span class="corner-ribbon">${esc(item.badge)}</span>` : ""}
           </div>
           <div class="diner-card-body">
@@ -353,6 +368,16 @@
         </article>`
         )
         .join("");
+    }
+
+    const discEl = document.querySelector("[data-featured-disclaimer]");
+    if (discEl) {
+      if (home.featuredDisclaimer) {
+        discEl.hidden = false;
+        discEl.textContent = home.featuredDisclaimer;
+      } else {
+        discEl.hidden = true;
+      }
     }
 
     setText("[data-cta-kicker]", home.bottomCtaKicker);
@@ -436,8 +461,13 @@
     if (!boardsContainer || !menuData) return;
 
     const accEl = document.querySelector("[data-menu-accuracy]");
-    if (accEl && menuData.accuracyNotice) {
-      accEl.innerHTML = `<strong>Menu Accuracy Note:</strong> ${esc(menuData.accuracyNotice)}`;
+    if (accEl) {
+      if (menuData.accuracyNotice) {
+        accEl.hidden = false;
+        accEl.innerHTML = `<strong>Menu Accuracy Note:</strong> ${esc(menuData.accuracyNotice)}`;
+      } else {
+        accEl.hidden = true;
+      }
     }
 
     const visibleCats = (menuData.categories || []).filter((c) => c.visible !== false);
@@ -506,6 +536,11 @@
       if (extraEl && contact.contactFormInfo) {
         extraEl.hidden = false;
         extraEl.textContent = contact.contactFormInfo;
+      }
+      const accessEl = document.querySelector("[data-accessibility-note]");
+      if (accessEl && contact.accessibilityNote) {
+        accessEl.hidden = false;
+        accessEl.textContent = contact.accessibilityNote;
       }
       const resLink = document.querySelector("[data-reservation-link]");
       if (resLink && contact.reservationUrl) {
