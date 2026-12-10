@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img" aria-label="Happ's Since 1962 logo">
+  <rect width="520" height="220" fill="none"/>
+  <path d="M90 36 Q220 36 260 12 Q300 36 430 36 Q305 42 260 56 Q215 42 90 36 Z" fill="#63588F" stroke="#17201C" stroke-width="2"/>
+  <ellipse cx="260" cy="24" rx="8" ry="14" fill="#63588F" stroke="#17201C" stroke-width="2"/>
+  <text x="260" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="112" font-weight="900" letter-spacing="3" fill="#D3AE58" stroke="#17201C" stroke-width="8" paint-order="stroke">HAPP'S</text>
+  <text x="260" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="112" font-weight="900" letter-spacing="3" fill="#D3AE58">HAPP'S</text>
+  <line x1="48" y1="186" x2="178" y2="186" stroke="#D3AE58" stroke-width="3"/>
+  <line x1="342" y1="186" x2="472" y2="186" stroke="#D3AE58" stroke-width="3"/>
+  <text x="260" y="195" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#E5C678">Since 1962</text>
+</svg>

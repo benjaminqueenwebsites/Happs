@@ -22,7 +22,7 @@
       const totalMinutes = (Number(parts.hour) % 24) * 60 + Number(parts.minute);
 
       if (dayIndex === 1) return { isOpen: false, text: "Closed Monday · Opens Tue 8 AM", dayIndex };
-      if (totalMinutes >= 480 && totalMinutes < 900) return { isOpen: true, text: "Open Now · Today 8 AM – 3 PM", dayIndex };
+      if (totalMinutes >= 480 && totalMinutes < 900) return { isOpen: true, text: "Open Now · Today 8 AM to 3 PM", dayIndex };
       if (totalMinutes < 480) return { isOpen: false, text: "Closed Now · Opens Today at 8 AM", dayIndex };
       return {
         isOpen: false,
@@ -30,7 +30,7 @@
         dayIndex
       };
     } catch {
-      return { isOpen: false, text: "Tue–Sun: 8 AM – 3 PM · Closed Monday", dayIndex: -1 };
+      return { isOpen: false, text: "Tue to Sun: 8 AM to 3 PM · Closed Monday", dayIndex: -1 };
     }
   }
 
