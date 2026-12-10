@@ -1,0 +1,272 @@
+backend:
+  name: github
+  repo: YOUR-USERNAME/YOUR-REPO
+  branch: main
+
+publish_mode: editorial_workflow
+
+media_folder: "assets/images"
+public_folder: "assets/images"
+
+collections:
+  - name: "business_contact"
+    label: "1. Business & Contact Info"
+    files:
+      - name: "business"
+        label: "Business Information"
+        file: "data/business.json"
+        fields:
+          - { label: "Business Name", name: "name", widget: "string" }
+          - { label: "Logo", name: "logo", widget: "image" }
+          - { label: "Phone Number", name: "phone", widget: "string" }
+          - { label: "Email Address", name: "email", widget: "string", required: false }
+          - { label: "Street Address", name: "streetAddress", widget: "string" }
+          - { label: "City, State & ZIP", name: "cityStateZip", widget: "string" }
+          - { label: "Hours Summary", name: "hoursSummary", widget: "string" }
+          - { label: "Holiday Hours Notice", name: "holidayHours", widget: "string", required: false }
+          - { label: "Google Maps Directions URL", name: "mapsLink", widget: "string" }
+          - { label: "Google Maps Embed URL", name: "mapsEmbedUrl", widget: "string" }
+          - label: "Weekly Business Hours"
+            name: "schedule"
+            widget: "list"
+            fields:
+              - { label: "Day", name: "day", widget: "string" }
+              - { label: "Hours", name: "hours", widget: "string" }
+              - { label: "Closed", name: "closed", widget: "boolean", default: false }
+              - { label: "Day Index (0=Sun..6=Sat)", name: "dayIndex", widget: "number", value_type: "int" }
+          - label: "Social Media Links"
+            name: "socials"
+            widget: "list"
+            fields:
+              - { label: "Platform", name: "platform", widget: "string" }
+              - { label: "URL", name: "url", widget: "string" }
+              - { label: "Enabled", name: "enabled", widget: "boolean", default: false }
+
+      - name: "contact"
+        label: "Contact & Location Page Details"
+        file: "data/contact.json"
+        fields:
+          - { label: "Kicker", name: "sectionKicker", widget: "string" }
+          - { label: "Heading", name: "heading", widget: "string" }
+          - { label: "Subtext", name: "subtext", widget: "string" }
+          - { label: "Phone Number", name: "phone", widget: "string" }
+          - { label: "Email Address", name: "email", widget: "string", required: false }
+          - { label: "Full Address", name: "address", widget: "string" }
+          - { label: "Directions URL", name: "directionsUrl", widget: "string" }
+          - { label: "Ordering Link (Grubhub)", name: "orderUrl", widget: "string" }
+          - { label: "Reservation / Catering URL", name: "reservationUrl", widget: "string", required: false }
+          - { label: "Contact Form or Inquiry Note", name: "contactFormInfo", widget: "text", required: false }
+
+  - name: "home_about"
+    label: "2. Homepage & About"
+    files:
+      - name: "homepage"
+        label: "Homepage Content"
+        file: "data/homepage.json"
+        fields:
+          - { label: "Badge Text", name: "badgeText", widget: "string" }
+          - { label: "Main Headline", name: "headline", widget: "string" }
+          - { label: "Homepage Description", name: "description", widget: "text" }
+          - { label: "Homepage Background Image", name: "backgroundImage", widget: "image", required: false }
+          - { label: "Promotional Highlight", name: "promoHighlight", widget: "string", required: false }
+          - { label: "Primary CTA Text", name: "primaryCtaText", widget: "string" }
+          - { label: "Primary CTA Link", name: "primaryCtaUrl", widget: "string" }
+          - { label: "Secondary CTA Text", name: "secondaryCtaText", widget: "string" }
+          - { label: "Secondary CTA Link", name: "secondaryCtaUrl", widget: "string" }
+          - { label: "Tertiary CTA Text", name: "tertiaryCtaText", widget: "string" }
+          - { label: "Tertiary CTA Link", name: "tertiaryCtaUrl", widget: "string" }
+          - { label: "Featured Hero Photo", name: "heroPhoto", widget: "image" }
+          - { label: "Hero Photo Alt Text", name: "heroPhotoAlt", widget: "string" }
+          - { label: "Hero Photo Caption", name: "heroPhotoCaption", widget: "string" }
+          - { label: "Hero Photo Tag", name: "heroPhotoTag", widget: "string" }
+          - { label: "Featured Section Title", name: "featuredTitle", widget: "string" }
+          - label: "Featured Menu Items"
+            name: "featuredItems"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Price", name: "price", widget: "string", required: false }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Photo", name: "image", widget: "image" }
+              - { label: "Photo Alt Text", name: "imageAlt", widget: "string" }
+              - { label: "Badge", name: "badge", widget: "string", required: false }
+              - { label: "Published", name: "published", widget: "boolean", default: true }
+          - { label: "Bottom CTA Kicker", name: "bottomCtaKicker", widget: "string" }
+          - { label: "Bottom CTA Heading", name: "bottomCtaHeading", widget: "string" }
+          - { label: "Bottom CTA Description", name: "bottomCtaDescription", widget: "text" }
+
+      - name: "about"
+        label: "About & Family Story"
+        file: "data/about.json"
+        fields:
+          - { label: "Kicker", name: "kicker", widget: "string" }
+          - { label: "Heading", name: "heading", widget: "string" }
+          - { label: "Badge", name: "badge", widget: "string" }
+          - { label: "About Us Description", name: "aboutDescription", widget: "text" }
+          - { label: "Business History", name: "businessHistory", widget: "text" }
+          - { label: "Additional Business Story", name: "businessStory", widget: "text", required: false }
+          - label: "Featured About Images"
+            name: "featuredImages"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Image", name: "image", widget: "image" }
+              - { label: "Caption", name: "caption", widget: "string", required: false }
+              - { label: "Alt Text", name: "alt", widget: "string", required: false }
+          - label: "Owner & Staff Biographies"
+            name: "staffBios"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Role", name: "role", widget: "string", required: false }
+              - { label: "Bio", name: "bio", widget: "text" }
+              - { label: "Photo", name: "photo", widget: "image", required: false }
+              - { label: "Published", name: "published", widget: "boolean", default: true }
+          - label: "Quick Highlights"
+            name: "highlights"
+            widget: "list"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Value", name: "value", widget: "string" }
+
+  - name: "menu_management"
+    label: "3. Menu Management"
+    files:
+      - name: "menu"
+        label: "Menu Categories & Items"
+        file: "data/menu.json"
+        fields:
+          - { label: "Menu Accuracy Note", name: "accuracyNotice", widget: "text" }
+          - label: "Menu Categories"
+            name: "categories"
+            widget: "list"
+            fields:
+              - { label: "Category ID (slug)", name: "id", widget: "string" }
+              - { label: "Category Title", name: "title", widget: "string" }
+              - { label: "Kicker", name: "kicker", widget: "string", required: false }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
+              - { label: "Visible on Menu", name: "visible", widget: "boolean", default: true }
+              - label: "Menu Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Item Name", name: "name", widget: "string" }
+                  - { label: "Price (leave blank for Ask at counter)", name: "price", widget: "string", required: false }
+                  - { label: "Description", name: "description", widget: "text", required: false }
+                  - { label: "Food Photo", name: "photo", widget: "image", required: false }
+                  - { label: "Available", name: "available", widget: "boolean", default: true }
+                  - { label: "Highlight as Special", name: "special", widget: "boolean", default: false }
+                  - label: "Dietary Labels"
+                    name: "dietary"
+                    widget: "select"
+                    multiple: true
+                    required: false
+                    options: ["Vegetarian", "Vegan", "Gluten-Free"]
+
+  - name: "promotions_media"
+    label: "4. Promotions & Media"
+    files:
+      - name: "promotions"
+        label: "Promotions & Announcements"
+        file: "data/promotions.json"
+        fields:
+          - label: "Promotions & Specials"
+            name: "items"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Daily Special", "Weekly Special", "Seasonal Promotion", "Limited-Time Offer", "Holiday Announcement", "Upcoming Event"]
+              - { label: "Badge", name: "badge", widget: "string", required: false }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Schedule Start (YYYY-MM-DD)", name: "startDate", widget: "datetime", required: false }
+              - { label: "Schedule End (YYYY-MM-DD)", name: "endDate", widget: "datetime", required: false }
+              - { label: "Published", name: "published", widget: "boolean", default: true }
+
+      - name: "media"
+        label: "Photos & Gallery"
+        file: "data/media.json"
+        fields:
+          - { label: "Homepage Banner Image", name: "homepageBannerImage", widget: "image", required: false }
+          - { label: "Homepage Banner Caption", name: "homepageBannerCaption", widget: "string", required: false }
+          - label: "Photo Gallery"
+            name: "gallery"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Photo", name: "image", widget: "image" }
+              - { label: "Caption", name: "caption", widget: "string", required: false }
+              - { label: "Alt Text", name: "alt", widget: "string", required: false }
+              - { label: "Published", name: "published", widget: "boolean", default: true }
+
+  - name: "pages_settings"
+    label: "5. Website Pages & Settings"
+    files:
+      - name: "pages"
+        label: "Page Controls & Visibility"
+        file: "data/pages.json"
+        fields:
+          - label: "Home Page Sections"
+            name: "home"
+            widget: "object"
+            fields:
+              - { label: "Show Hero", name: "showHero", widget: "boolean", default: true }
+              - { label: "Show Promotions", name: "showPromotions", widget: "boolean", default: true }
+              - { label: "Show Counter Favorites", name: "showFavorites", widget: "boolean", default: true }
+              - { label: "Show Photo Gallery", name: "showGallery", widget: "boolean", default: true }
+              - { label: "Show About Story", name: "showAbout", widget: "boolean", default: true }
+              - { label: "Show Bottom CTA", name: "showBottomCta", widget: "boolean", default: true }
+          - label: "Menu Page Controls"
+            name: "menu"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Page Lead Text", name: "lead", widget: "text" }
+              - { label: "Show Search & Filter Bar", name: "showSearch", widget: "boolean", default: true }
+              - { label: "Show Promotions", name: "showPromotions", widget: "boolean", default: true }
+              - { label: "Show Bottom CTA", name: "showBottomCta", widget: "boolean", default: true }
+          - label: "Visit Page Controls"
+            name: "visit"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Page Lead Text", name: "lead", widget: "text" }
+              - { label: "Show Contact Info", name: "showContactInfo", widget: "boolean", default: true }
+              - { label: "Show Hours Table", name: "showHours", widget: "boolean", default: true }
+              - { label: "Show Google Map", name: "showMap", widget: "boolean", default: true }
+
+      - name: "settings"
+        label: "Website Settings & SEO"
+        file: "data/settings.json"
+        fields:
+          - { label: "Top Bar Tagline", name: "topBarTagline", widget: "string" }
+          - { label: "Favicon", name: "favicon", widget: "image", required: false }
+          - label: "Announcement Banner"
+            name: "announcementBanner"
+            widget: "object"
+            fields:
+              - { label: "Enable Banner", name: "enabled", widget: "boolean", default: false }
+              - { label: "Banner Text", name: "text", widget: "string", required: false }
+              - { label: "Link Text", name: "linkText", widget: "string", required: false }
+              - { label: "Link URL", name: "linkUrl", widget: "string", required: false }
+          - label: "SEO Titles & Descriptions"
+            name: "seo"
+            widget: "object"
+            fields:
+              - { label: "Home SEO Title", name: "homeTitle", widget: "string" }
+              - { label: "Home SEO Description", name: "homeDescription", widget: "text" }
+              - { label: "Menu SEO Title", name: "menuTitle", widget: "string" }
+              - { label: "Menu SEO Description", name: "menuDescription", widget: "text" }
+              - { label: "Visit SEO Title", name: "visitTitle", widget: "string" }
+              - { label: "Visit SEO Description", name: "visitDescription", widget: "text" }
+          - label: "Social Media Links"
+            name: "socials"
+            widget: "list"
+            fields:
+              - { label: "Platform", name: "platform", widget: "string" }
+              - { label: "URL", name: "url", widget: "string" }
+              - { label: "Enabled", name: "enabled", widget: "boolean", default: false }

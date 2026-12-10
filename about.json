@@ -1,0 +1,15 @@
+{
+  "kicker": "Neighborhood Tradition",
+  "heading": "Four Generations at the Griddle",
+  "badge": "Happ's · Since 1962 · Philadelphia",
+  "aboutDescription": "Happ's Luncheonette is a longstanding, family-run neighborhood luncheonette serving Philadelphia from 1862 Frankford Ave.",
+  "businessHistory": "Known by locals as a quick, no-frills Philadelphia corner counter for food on the go, Happ's focuses on straightforward breakfast sandwiches and lunch classics cooked fresh to order. Stop by, call ahead, or schedule a fast pickup order on Grubhub.",
+  "businessStory": "",
+  "featuredImages": [],
+  "staffBios": [],
+  "highlights": [
+    { "label": "Service Style", "value": "Grab & Go / Pickup" },
+    { "label": "Open Days", "value": "Tue to Sun · 8 AM to 3 PM" },
+    { "label": "Closed", "value": "Mondays" }
+  ]
+}

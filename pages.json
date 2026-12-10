@@ -1,0 +1,24 @@
+{
+  "home": {
+    "showHero": true,
+    "showPromotions": true,
+    "showFavorites": true,
+    "showGallery": true,
+    "showAbout": true,
+    "showBottomCta": true
+  },
+  "menu": {
+    "title": "Counter Menu",
+    "lead": "Grab breakfast or lunch on the go at 1862 Frankford Ave, call (215) 739-6542, or order ahead for pickup through Grubhub.",
+    "showSearch": true,
+    "showPromotions": true,
+    "showBottomCta": true
+  },
+  "visit": {
+    "title": "Visit & Hours",
+    "lead": "1862 Frankford Ave in Philadelphia. Stop in for food on the go, call us, or order ahead for pickup through Grubhub.",
+    "showContactInfo": true,
+    "showHours": true,
+    "showMap": true
+  }
+}

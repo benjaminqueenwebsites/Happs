@@ -1,0 +1,25 @@
+{
+  "name": "Happ's Luncheonette",
+  "logo": "assets/images/happs-logo.png",
+  "phone": "(215) 739-6542",
+  "email": "",
+  "streetAddress": "1862 Frankford Ave",
+  "cityStateZip": "Philadelphia, PA 19125",
+  "hoursSummary": "Tue to Sun: 8 AM to 3 PM · Mon: Closed",
+  "holidayHours": "",
+  "mapsLink": "https://www.google.com/maps/search/?api=1&query=1862+Frankford+Ave+Philadelphia+PA+19125",
+  "mapsEmbedUrl": "https://maps.google.com/maps?q=1862%20Frankford%20Ave,%20Philadelphia,%20PA%2019125&t=&z=16&ie=UTF8&iwloc=&output=embed",
+  "schedule": [
+    { "day": "Monday", "hours": "Closed", "closed": true, "dayIndex": 1 },
+    { "day": "Tuesday", "hours": "8:00 AM to 3:00 PM", "closed": false, "dayIndex": 2 },
+    { "day": "Wednesday", "hours": "8:00 AM to 3:00 PM", "closed": false, "dayIndex": 3 },
+    { "day": "Thursday", "hours": "8:00 AM to 3:00 PM", "closed": false, "dayIndex": 4 },
+    { "day": "Friday", "hours": "8:00 AM to 3:00 PM", "closed": false, "dayIndex": 5 },
+    { "day": "Saturday", "hours": "8:00 AM to 3:00 PM", "closed": false, "dayIndex": 6 },
+    { "day": "Sunday", "hours": "8:00 AM to 3:00 PM", "closed": false, "dayIndex": 0 }
+  ],
+  "socials": [
+    { "platform": "Instagram", "url": "https://www.instagram.com/", "enabled": false },
+    { "platform": "Facebook", "url": "https://www.facebook.com/", "enabled": false }
+  ]
+}
