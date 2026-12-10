@@ -1,0 +1,22 @@
+{
+  "topBarTagline": "PHILADELPHIA LUNCHEONETTE · MADE FOR ON THE GO",
+  "favicon": "assets/images/happs-logo.svg",
+  "announcementBanner": {
+    "enabled": false,
+    "text": "",
+    "linkText": "",
+    "linkUrl": ""
+  },
+  "seo": {
+    "homeTitle": "Happ's Luncheonette | Breakfast & Lunch On the Go in Philadelphia, PA",
+    "homeDescription": "Happ's Luncheonette at 1862 Frankford Ave in Philadelphia, PA. Classic neighborhood luncheonette built for meals on the go. Open Tuesday to Sunday, 8 AM to 3 PM.",
+    "menuTitle": "Menu | Happ's Luncheonette · Breakfast & Lunch On the Go in Philadelphia",
+    "menuDescription": "Counter menu for Happ's Luncheonette at 1862 Frankford Ave in Philadelphia, PA: Breakfast, Lunch, Burgers, Steaks, and Hoagies.",
+    "visitTitle": "Visit, Hours & Map | Happ's Luncheonette · 1862 Frankford Ave, Philadelphia, PA",
+    "visitDescription": "Visit Happ's Luncheonette at 1862 Frankford Ave, Philadelphia, PA 19125. Open Tuesday to Sunday, 8 AM to 3 PM (closed Monday). Call (215) 739-6542."
+  },
+  "socials": [
+    { "platform": "Instagram", "url": "https://www.instagram.com/", "enabled": false },
+    { "platform": "Facebook", "url": "https://www.facebook.com/", "enabled": false }
+  ]
+}

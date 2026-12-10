@@ -1,0 +1,79 @@
+{
+  "accuracyNotice": "Breakfast and lunch items and prices below are based on public listings and should be treated as unverified until confirmed at the counter or on Grubhub. Burger, steak, and hoagie selections are placeholders with prices available at the counter.",
+  "categories": [
+    {
+      "id": "breakfast",
+      "title": "Breakfast",
+      "kicker": "All Day",
+      "subtitle": "Served all day, on your choice of bread.",
+      "visible": true,
+      "items": [
+        { "name": "Egg & Cheese", "price": "$7", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Egg White & Cheese", "price": "$9", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Bacon, Egg & Cheese", "price": "$9", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Sausage, Egg & Cheese", "price": "$9", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Turkey Bacon, Egg & Cheese", "price": "$9", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Ham, Egg & Cheese", "price": "$9", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Hot Sausage, Egg & Cheese", "price": "$10", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Steak, Egg & Cheese", "price": "$10", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Chicken, Egg & Cheese", "price": "$10", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Egg & Cheese Burger", "price": "$10", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Muffin, corn or blueberry", "price": "$3", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Extra Bacon or Turkey Bacon", "price": "$3", "description": "", "photo": "", "available": true, "special": false, "dietary": [] }
+      ]
+    },
+    {
+      "id": "lunch",
+      "title": "Lunch",
+      "kicker": "Lunch Counter",
+      "subtitle": "Sandwiches on white or wheat, toasted if you like.",
+      "visible": true,
+      "items": [
+        { "name": "Grilled Cheese", "price": "$5", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Grilled Ham & Cheese", "price": "$9", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "T.B.L.T.", "price": "$9", "description": "Turkey bacon, lettuce and tomato.", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Hot Sausage & Cheese", "price": "$9", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Ham & Cheese", "price": "$8", "description": "Lettuce, tomato and onion.", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Ham & Cheese Club", "price": "$9", "description": "With bacon or turkey bacon.", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Tuna", "price": "$8", "description": "Cheese, lettuce and tomato.", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Tuna Cheese Club", "price": "$9", "description": "With bacon or turkey bacon.", "photo": "", "available": true, "special": false, "dietary": [] }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "kicker": "Counter Board",
+      "subtitle": "Placeholder selections · Ask at the counter or check Grubhub for pricing",
+      "visible": true,
+      "items": [
+        { "name": "Hamburger", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Cheeseburger", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Bacon Cheeseburger", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] }
+      ]
+    },
+    {
+      "id": "steaks",
+      "title": "Steaks",
+      "kicker": "Counter Board",
+      "subtitle": "Placeholder selections · Ask at the counter or check Grubhub for pricing",
+      "visible": true,
+      "items": [
+        { "name": "Cheese Steak", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Egg Cheese Steak", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Chicken Cheese Steak", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] }
+      ]
+    },
+    {
+      "id": "hoagies",
+      "title": "Hoagies",
+      "kicker": "Counter Board",
+      "subtitle": "Placeholder selections · Ask at the counter or check Grubhub for pricing",
+      "visible": true,
+      "items": [
+        { "name": "Ham & Cheese Hoagie", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Turkey Hoagie", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] },
+        { "name": "Tuna Hoagie", "price": "", "description": "", "photo": "", "available": true, "special": false, "dietary": [] }
+      ]
+    }
+  ]
+}
