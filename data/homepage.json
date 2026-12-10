@@ -21,7 +21,7 @@
       "title": "Bacon, Egg & Cheese",
       "price": "$9",
       "description": "Served all day on your choice of bread.",
-      "image": "assets/images/hero-sandwich.jpg",
+      "image": "/assets/images/griddle.jpg",
       "imageAlt": "Bacon, Egg and Cheese sandwich on choice of bread",
       "badge": "All-Day Breakfast",
       "published": true
