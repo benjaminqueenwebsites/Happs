@@ -10,7 +10,7 @@
   "secondaryCtaUrl": "menu.html",
   "tertiaryCtaText": "Hours & Map",
   "tertiaryCtaUrl": "visit.html",
-  "heroPhoto": "assets/images/hero-sandwich.jpg",
+  "heroPhoto": "/assets/images/cheesesteak.jpg",
   "heroPhotoAlt": "Fresh breakfast sandwich from Happ's Luncheonette",
   "heroPhotoCaption": "1862 Frankford Ave · Meals On the Go",
   "heroPhotoTag": "Pickup Ready",
@@ -30,7 +30,7 @@
       "title": "Steak, Egg & Cheese",
       "price": "$10",
       "description": "Served hot off the griddle on your choice of bread.",
-      "image": "assets/images/cheesesteak.jpg",
+      "image": "/assets/images/cheesesteak.jpg",
       "imageAlt": "Steak, Egg and Cheese sandwich off the griddle",
       "badge": "Griddle Favorite",
       "published": true
@@ -39,7 +39,7 @@
       "title": "Ham & Cheese Club",
       "price": "$9",
       "description": "On white or wheat, toasted if you like, with bacon or turkey bacon.",
-      "image": "assets/images/griddle.jpg",
+      "image": "/assets/images/griddle.jpg",
       "imageAlt": "Ham and Cheese Club sandwich toasted on white or wheat",
       "badge": "Lunch Counter",
       "published": true
