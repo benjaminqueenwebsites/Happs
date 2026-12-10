@@ -1,0 +1,50 @@
+{
+  "badgeText": "Philadelphia Luncheonette · Built for On the Go",
+  "headline": "Hot Off the Griddle. Ready When You're On the Go.",
+  "description": "Happ's Luncheonette at 1862 Frankford Ave is a classic Philadelphia neighborhood counter built for busy days and meals on the go. Grab hot breakfast and lunch sandwiches cooked fresh to order, or order ahead for fast pickup through Grubhub.",
+  "backgroundImage": "",
+  "promoHighlight": "",
+  "primaryCtaText": "Order Online ↗",
+  "primaryCtaUrl": "https://www.grubhub.com/restaurant/happs-luncheonette-1862-frankford-ave-philadelphia/5715736?affiliate=1082&utm_source=yelp&utm_medium=affiliate&utm_campaign=1082&utm_content=5715736&orderMethod=pickup&utm_source_id=3c5610c4-2e50-4ccc-87d6-481b4ff4b5f6",
+  "secondaryCtaText": "Browse Menu",
+  "secondaryCtaUrl": "menu.html",
+  "tertiaryCtaText": "Hours & Map",
+  "tertiaryCtaUrl": "visit.html",
+  "heroPhoto": "assets/images/hero-sandwich.jpg",
+  "heroPhotoAlt": "Fresh breakfast sandwich from Happ's Luncheonette",
+  "heroPhotoCaption": "1862 Frankford Ave · Meals On the Go",
+  "heroPhotoTag": "Pickup Ready",
+  "featuredTitle": "Counter Favorites",
+  "featuredItems": [
+    {
+      "title": "Bacon, Egg & Cheese",
+      "price": "$9",
+      "description": "Served all day on your choice of bread.",
+      "image": "assets/images/hero-sandwich.jpg",
+      "imageAlt": "Bacon, Egg and Cheese sandwich on choice of bread",
+      "badge": "All-Day Breakfast",
+      "published": true
+    },
+    {
+      "title": "Steak, Egg & Cheese",
+      "price": "$10",
+      "description": "Served hot off the griddle on your choice of bread.",
+      "image": "assets/images/cheesesteak.jpg",
+      "imageAlt": "Steak, Egg and Cheese sandwich off the griddle",
+      "badge": "Griddle Favorite",
+      "published": true
+    },
+    {
+      "title": "Ham & Cheese Club",
+      "price": "$9",
+      "description": "On white or wheat, toasted if you like, with bacon or turkey bacon.",
+      "image": "assets/images/griddle.jpg",
+      "imageAlt": "Ham and Cheese Club sandwich toasted on white or wheat",
+      "badge": "Lunch Counter",
+      "published": true
+    }
+  ],
+  "bottomCtaKicker": "Fast Pickup or Counter Service",
+  "bottomCtaHeading": "Ready for Breakfast or Lunch On the Go?",
+  "bottomCtaDescription": "Stop by 1862 Frankford Ave in Philadelphia or send a pickup order through Grubhub."
+}
